@@ -35,13 +35,13 @@ a{color:inherit}
 nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
 nav.sc{background:rgba(10,12,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 nav .wrap{display:flex;align-items:center;gap:16px;min-height:68px;padding-inline:max(5vw,16px)}
-.logo{font:600 17px "Inter Tight",sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:12px}
+.logo{font:600 17px "Inter Tight",sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:12px;white-space:nowrap;flex:none}
 .logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;border:1px solid #2c3444;background:linear-gradient(160deg,#1b2130,#0f1218);font-size:14px;color:var(--acc2)}
 .nl{display:flex;gap:2px}
 .nl a{flex:none;text-decoration:none;font-size:15px;color:var(--mute);padding:10px 14px;border-radius:8px;transition:color .25s}
 .nl a:hover,.nl a:focus-visible{color:var(--ink);outline:none}
 .nl a.on{color:var(--ink)}
-@media(max-width:780px){.nl a:not(.cta){display:none}}
+@media(max-width:1020px){.nl a:not(.cta){display:none}}
 .nl .cta{color:#0a0c10;background:var(--ink);font-weight:600;margin-left:8px}
 .nl .cta:hover{color:#0a0c10;background:#fff}
 </style>
